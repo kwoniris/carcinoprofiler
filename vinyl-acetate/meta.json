@@ -1,0 +1,8 @@
+{
+  "chemical_id": "vinyl_acetate",
+  "name": "vinyl acetate",
+  "run": "20261027-105132_search-vinyl_acetate",
+  "step6": "claude-haiku-5.5_gpt-6.1-terra",
+  "synthesis": "claude-sonnet-5.5",
+  "updated": "2026-11-30"
+}

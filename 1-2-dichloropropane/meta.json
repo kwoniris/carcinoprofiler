@@ -1,0 +1,8 @@
+{
+  "chemical_id": "1_2_dichloropropane",
+  "name": "1,2-dichloropropane",
+  "run": "20261129-211524_search-1_2_dichloropropane",
+  "step6": "claude-haiku-5.5_gpt-6.1-terra",
+  "synthesis": "claude-sonnet-5.5",
+  "updated": "2026-11-30"
+}
